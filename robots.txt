@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hzprestoration.com/sitemap.xml
